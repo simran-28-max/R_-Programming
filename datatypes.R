@@ -36,3 +36,9 @@ final_price<-discount_price-25
 print(price)
 print(discount_price)
 print(final_price)
+help(mean)
+help(sum)
+help(paste)
+first_name<-"Simran"
+last_name<-"Kaur"
+paste(first_name,last_name, sep="-")

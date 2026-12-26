@@ -238,3 +238,5 @@ employee<-data.frame(
     salary=c(60000,50000,45000)
 )
 write.csv(employee,"employee.csv",row.names=FALSE)
+employee_data<-read.csv("employee.csv")
+print(employee_data)
